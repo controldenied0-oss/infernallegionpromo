@@ -134,6 +134,8 @@ footer{border-top-color:var(--rule)}
 .show-media-slot{display:grid;place-items:center;overflow:hidden;border:1px dashed var(--rule);
   background:#100e0c;color:#d2bd8c;font-size:14px;font-weight:bold;letter-spacing:2px}
 .show-poster .show-media-slot{aspect-ratio:2/3}
+.show-poster .show-photo-placeholder{display:block;aspect-ratio:auto}
+.show-poster .show-photo-placeholder img{height:auto}
 #featured-reel[hidden]{display:none}
 #featured-reel{margin-top:12px}
 .featured-reel-preview{display:grid;grid-template-columns:88px minmax(0,1fr) auto;
@@ -176,10 +178,10 @@ nav a:focus-visible{outline:2px solid #e3c789;outline-offset:3px}
       </div>
     </div>
     <figure class="show-media show-poster">
-      <div class="show-media-slot">
-        <img src="https://assets.bigcartel.com/product_images/437982891/helstar.jpg" alt="Helstar band emblem" decoding="async">
+      <div class="show-media-slot show-photo-placeholder">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Helstar_29_%2830386714534%29.jpg/960px-Helstar_29_%2830386714534%29.jpg" alt="Helstar performing live under red and blue stage lights" width="960" height="640" decoding="async">
       </div>
-      <figcaption>Show poster TBA</figcaption>
+      <figcaption>Show poster TBA<br>Live photo by <a href="https://commons.wikimedia.org/wiki/File:Helstar_29_(30386714534).jpg">Jeffrey Pollack</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></figcaption>
     </figure>
   </article>
 </section>
